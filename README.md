@@ -1,5 +1,7 @@
 # UK retail trading monitor
 
+[![Tests](https://github.com/stefanchardakov/uk-retail-trading-monitor/actions/workflows/tests.yml/badge.svg)](https://github.com/stefanchardakov/uk-retail-trading-monitor/actions/workflows/tests.yml)
+
 **Question:** which parts of British retail are really growing, and which are only charging more?
 
 **Answer (three months to November 2026, against a year earlier):**
@@ -11,7 +13,7 @@
 
 ![Growth by sector](images/growth.png)
 
-Full table: [`outputs/latest_report.md`](outputs/latest_report.md).
+These bullets describe the release of 18 December 2026. The chart above and the [latest table](outputs/latest_report.md) refresh with each monthly run.
 
 ## What a retailer could do with it
 1. Compare your own sales growth with your sector's volume figure, not just the cash figure.
