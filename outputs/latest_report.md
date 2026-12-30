@@ -1,6 +1,6 @@
 # Retail trading summary: 3 months to November 2026
 
-Great Britain, seasonally adjusted, compared with a year earlier. Source used: saved snapshot.
+Great Britain, seasonally adjusted, compared with a year earlier. Source used: live download.
 
 | Sector | Value % | Volume % | Implied price effect % | Online share % |
 | --- | --- | --- | --- | --- |
